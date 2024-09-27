@@ -80,13 +80,25 @@ The system will depend on Docker for containerization, and external APIs (e.g., 
 ---
 
 # 5. System Models/Diagrams
+## 5.1 Use Case Diagram
 ![Use Case Diagram](link_to_diagram)
+
+## 5.2 Data Flow Diagram
+![Data Flow Diagram](link_to_diagram)
 
 ---
 
 # 6. Validation and Verification
-- **Performance Testing**: Ensure response time meets criteria.
-- **Security Testing**: Conduct using Burp Suite.
+
+## 6.1 Testing Methods
+- **Performance Testing**: Ensure response times meet specified criteria.
+- **Usability Testing**: Conduct user feedback sessions to gather insights on interface and functionality.
+- **Security Testing**: Utilize tools like Burp Suite and Zed Attack Proxy to identify and fix vulnerabilities.
+
+## 6.2 Acceptance Criteria
+- All functional requirements must be implemented and verified.
+- Response times must consistently meet the 3-second threshold.
+- User ratings and engagement metrics must be collected and reported accurately
 
 ---
 
