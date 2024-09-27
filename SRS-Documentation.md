@@ -76,6 +76,7 @@ The system will depend on Docker for containerization, and external APIs (e.g., 
 - **Performance**: The system must handle 100 concurrent users.
 - **Security**: Implement DoS protection.
 - **Usability**: Should be simple, intuitive, and similar to modern chatbot interfaces
+- **Maintainability**: The codebase should be modular to allow for easy updates and maintenance.
 ---
 
 # 5. System Models/Diagrams
