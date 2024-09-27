@@ -20,6 +20,14 @@ The purpose of this document is to define the software requirements for the deve
 
 The IT support chatbot will allow users to ask questions related to IT issues, such as password recovery, software installation, and troubleshooting. The chatbot will assist users with IT-related queries on campus, ensuring efficient and accurate responses. It will be integrated with existing IT systems and will be accessible via the CSE department web server.
 
+### 1.3 Definitions, Acronyms, and Abbreviations
+
+SRS: Software Requirements Specification
+AI: Artificial Intelligence
+FR: Functional Requirement
+DoS: Denial of Service
+
+
 ---
 
 ## 2. Overall Description
