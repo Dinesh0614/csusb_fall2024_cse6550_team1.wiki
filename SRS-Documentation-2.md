@@ -86,7 +86,8 @@ The chatbot will connect with the university's databases to fetch information an
 
 ### 3.3 System Models
 
-####3.3.1 Use case
+#### 3.3.1 Use case
+
 ![Use Case Diagram](link_to_diagram)
 
 #### 3.3.2 Data Flow Diagram
