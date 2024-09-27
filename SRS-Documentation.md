@@ -109,5 +109,5 @@ The system will depend on Docker for containerization, and external APIs (e.g., 
 - **DoS**: Denial of Service
 ## 7.2 References
 
-- [GitHub Repository](your_github_repo_link)
+- [GitHub Repository](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1)
 - [Project Documentation](link_to_documentation)
