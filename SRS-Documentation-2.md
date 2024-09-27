@@ -12,10 +12,8 @@ Prepared by
 - <name>   <student #>   <e-mail>  
 
 **Instructor:** - [Nabeel Alzahrani](https://www.csusb.edu/profile/alzahran)
-**Course:** <place your course name here>  
-**Lab Section:** <place your lab section here>  
-**Teaching Assistant:** <place your TA’s name here>  
-**Date:** <place the date of submission here>  
+
+**Course:** <CSE 6550: Software Engineer Concepts - Fall 2024>  
 
 ## Contents
 - [Revisions](#revisions)
