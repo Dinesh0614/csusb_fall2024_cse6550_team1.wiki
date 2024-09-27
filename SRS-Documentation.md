@@ -2,7 +2,8 @@
 
 
 ## Table of Contents
-1. [Introduction](#Introduction)
+
+1. [Introduction](#introduction)
 2. [Overall Description](#overall-description)
 3. [Functional Requirements](#functional-requirements)
 4. [Non-Functional Requirements](#non-functional-requirements)
@@ -22,10 +23,10 @@ The IT support chatbot will allow users to ask questions related to IT issues, s
 
 ### 1.3 Definitions, Acronyms, and Abbreviations
 
-SRS: Software Requirements Specification
-AI: Artificial Intelligence
-FR: Functional Requirement
-DoS: Denial of Service
+- **SRS**: Software Requirements Specification
+- **AI**: Artificial Intelligence
+- **FR**: Functional Requirement
+- **DoS**: Denial of Service
 
 
 ---
