@@ -110,4 +110,4 @@ The system will depend on Docker for containerization, and external APIs (e.g., 
 ## 7.2 References
 
 - [GitHub Repository](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1)
-- [Project Documentation](link_to_documentation)
+- [Project Documentation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki)
