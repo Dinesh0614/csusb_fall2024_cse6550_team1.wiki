@@ -1,9 +1,5 @@
 # Software Requirements Specification for Campus IT Support Chatbot
-**Version:** 1.0  
-**Date:** [09/27/24]  
-**Authors:** [Dinesh Chapala]
 
----
 
 ## Table of Contents
 1. [Introduction](#Introduction)
