@@ -61,10 +61,14 @@ The system will depend on Docker for containerization, and external APIs (e.g., 
 ---
 
 # 3. Functional Requirements
-| ID  | Requirement                               | Priority |
-|-----|-------------------------------------------|----------|
-| FR-1| Chatbot shall respond within 3 seconds.  | High     |
-| FR-2| Chatbot shall provide citations.          | Medium   |
+
+| ID  | Requirement                                   | Priority |
+|-----|-----------------------------------------------|----------|
+| FR-1| Chatbot shall respond to queries in less than 3 seconds. | High     |
+| FR-2| Chatbot shall provide citations for answers.  | Medium   |
+| FR-3| Chatbot shall track user engagement metrics.  | Low      |
+| FR-4| Chatbot shall allow users to rate answers (right/wrong). | Medium   |
+| FR-5| Chatbot shall generate a 10-statistic report. | High     |
 
 ---
 
