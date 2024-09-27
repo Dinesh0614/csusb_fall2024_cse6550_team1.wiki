@@ -110,6 +110,13 @@ The chatbot will connect with the university's databases to fetch information an
 
 ---
 
-# Appendix - Group Log
+# Appendix
+
+## Group Log
 **Meeting Hours:**
 - Every Monday and Friday from 12:00pm(PST) to 1:00pm(PST)
+
+## References
+
+- [GitHub Repository](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1)
+- [Project Documentation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team1/wiki)
