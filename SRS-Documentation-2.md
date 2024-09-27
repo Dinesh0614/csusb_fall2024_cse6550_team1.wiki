@@ -1,5 +1,5 @@
 # Software Requirements Specification
-for  **<Campus IT support chatbot>**
+for  **Campus IT support chatbot**
 
 Prepared by  
 **Group Name:** <place your group name here>  
