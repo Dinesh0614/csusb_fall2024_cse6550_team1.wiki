@@ -1,6 +1,6 @@
 # Software Requirements Specification
 for  
-<Project>  
+<Campus IT support chatbot>  
 Version <X.X>  
 
 Prepared by  
