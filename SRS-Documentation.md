@@ -13,7 +13,7 @@
 
 ---
 
-## 1. Introduction
+# 1. Introduction
 ### 1.1 Purpose
 The purpose of this document is to define the software requirements for the development of an IT support chatbot for the Campus IT Department. The chatbot will assist users by providing automated responses to IT-related inquiries, improving support efficiency, and reducing manual intervention.
 
