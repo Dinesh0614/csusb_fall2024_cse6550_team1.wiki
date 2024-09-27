@@ -84,8 +84,13 @@ The chatbot will connect with the university's databases to fetch information an
 | FR-4| Chatbot shall allow users to rate answers (right/wrong). | Medium   |
 | FR-5| Chatbot shall generate a 10-statistic report. | High     |
 
-### 3.3 Use Case Model
+### 3.3 System Models
+
+####3.3.1 Use case
 ![Use Case Diagram](link_to_diagram)
+
+#### 3.3.2 Data Flow Diagram
+![Data Flow Diagram](link_to_diagram)
 
 ---
 
