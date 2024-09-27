@@ -11,7 +11,7 @@ Prepared by
 - <name>   <student #>   <e-mail>  
 - <name>   <student #>   <e-mail>  
 
-**Instructor:** <place your instructor’s name here>  
+**Instructor:** - [Nabeel Alzahrani](https://www.csusb.edu/profile/alzahran)
 **Course:** <place your course name here>  
 **Lab Section:** <place your lab section here>  
 **Teaching Assistant:** <place your TA’s name here>  
