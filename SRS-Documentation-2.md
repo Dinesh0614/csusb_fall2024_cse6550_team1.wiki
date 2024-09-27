@@ -1,11 +1,9 @@
 # Software Requirements Specification
-for  
-<Campus IT support chatbot>  
-Version <X.X>  
+for  **<Campus IT support chatbot>**
 
 Prepared by  
 **Group Name:** <place your group name here>  
-- <name>   <student #>   <e-mail>  
+- <Chapala, Dinesh>   <008447160>   <008447160@coyote.csusb.edu>  
 - <name>   <student #>   <e-mail>  
 - <name>   <student #>   <e-mail>  
 - <name>   <student #>   <e-mail>  
