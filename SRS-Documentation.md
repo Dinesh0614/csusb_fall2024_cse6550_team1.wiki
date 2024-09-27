@@ -6,7 +6,7 @@
 ---
 
 ## Table of Contents
-1. [Introduction](#introduction)
+1. [Introduction](#Introduction)
 2. [Overall Description](#overall-description)
 3. [Functional Requirements](#functional-requirements)
 4. [Non-Functional Requirements](#non-functional-requirements)
