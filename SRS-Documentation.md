@@ -80,6 +80,10 @@ The system will depend on Docker for containerization, and external APIs (e.g., 
 ---
 
 ## 7. Appendix
-### Glossary
+### 7.1 Glossary
 - **AI**: Artificial Intelligence
 - **FR**: Functional Requirement
+- **DoS**: Denial of Service
+## 7.2 References
+**GitHub Repository**
+**Project Documentation**
