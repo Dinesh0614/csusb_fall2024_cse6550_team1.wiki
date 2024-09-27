@@ -17,8 +17,7 @@
 The purpose of this document is to define the software requirements for the development of an IT support chatbot for the Campus IT Department. The chatbot will assist users by providing automated responses to IT-related inquiries, improving support efficiency, and reducing manual intervention.
 
 ### 1.2 Scope
-The IT support chatbot will allow users to ask questions related to IT issues, such as password recovery, software installation, and troubleshooting. The system will provide responses by retrieving information from a predefined corpus and leveraging AI to answer the queries within 3 seconds. This document details the functional and non-functional requirements, the technical specifications, and the constraints of the chatbot project.
-
+The IT support chatbot will allow users to ask questions related to IT issues, such as password recovery, software installation, and troubleshooting. The chatbot will assist users with IT-related queries on campus, ensuring efficient and accurate responses. It will be integrated with existing IT systems and will be accessible via the CSE department web server.
 ---
 
 ## 2. Overall Description
