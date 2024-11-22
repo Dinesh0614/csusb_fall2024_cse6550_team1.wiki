@@ -94,6 +94,7 @@ The system will depend on Docker for containerization, and external APIs (e.g., 
 - **Performance Testing**: Ensure response times meet specified criteria.
 - **Usability Testing**: Conduct user feedback sessions to gather insights on interface and functionality.
 - **Security Testing**: Utilize tools like Burp Suite and Zed Attack Proxy to identify and fix vulnerabilities.
+![Screenshot 2024-11-22 001429](https://github.com/user-attachments/assets/f5f42146-358b-4701-ac6a-1dc292e51508)
 
 ## 6.2 Acceptance Criteria
 - All functional requirements must be implemented and verified.
